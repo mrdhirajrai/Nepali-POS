@@ -1,0 +1,7 @@
+site_name: NepaliPOS Toolkit
+site_description: Open-source Python developer toolkit for Nepal-specific software.
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Roadmap & Scope: roadmap.md

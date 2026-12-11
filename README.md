@@ -34,7 +34,7 @@ Planned for future releases (not yet implemented):
 ## Installation
 
 ```bash
-pip install nepalipos-toolkit
+pip install git+https://github.com/mrdhirajrai/Nepali-POS.git
 ```
 
 For local development:

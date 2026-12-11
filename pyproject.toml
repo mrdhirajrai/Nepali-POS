@@ -53,10 +53,10 @@ windows-print = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-org/nepalipos-toolkit"
-Documentation = "https://github.com/your-org/nepalipos-toolkit#readme"
-Repository = "https://github.com/your-org/nepalipos-toolkit"
-Issues = "https://github.com/your-org/nepalipos-toolkit/issues"
+Homepage = "https://github.com/mrdhirajrai/Nepali-POS"
+Documentation = "https://github.com/mrdhirajrai/Nepali-POS#readme"
+Repository = "https://github.com/mrdhirajrai/Nepali-POS"
+Issues = "https://github.com/mrdhirajrai/Nepali-POS/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/nepalipos"]

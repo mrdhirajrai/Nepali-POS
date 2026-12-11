@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.0] - 2026-12-08
+## [0.1.0] - 2026-12-11
 
 ### Added
 - Initial project scaffolding (`pyproject.toml`, `src/` layout, `py.typed`, MIT license, GitHub templates, CI, MkDocs configuration).
@@ -15,3 +15,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `nepalipos.tax`: `calculate_vat`, `VatResult`, `TaxMode`, `apply_discount`, `DiscountResult`, and `DiscountType`.
 - `nepalipos.validation`: `validate_nepali_mobile`, `is_valid_nepali_mobile`, `normalize_nepali_mobile`, and `PhoneValidationResult`.
 - `nepalipos.pos`: `calculate_invoice`, `InvoiceLineInput`, `InvoiceLineResult`, and `InvoiceCalculation`.
+- `nepalipos.pos`: receipt rendering — `render_text_receipt`, `render_html_invoice`, `render_escpos_receipt`, `format_escpos_preview`, `increment_bill_number`, `ShopInfo`, `BillMetadata`, `EscPosOptions`, and `HtmlLayout`.
+- `apps/desktop`: Tkinter desktop demo app with receipt preview and printing (Windows printing via optional `pywin32`).

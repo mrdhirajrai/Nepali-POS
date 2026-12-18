@@ -29,7 +29,7 @@ Planned for future releases (not yet implemented):
 - Bikram Sambat (BS) ↔ Gregorian (AD) calendar conversion and holiday datasets (`nepalipos.calendar`)
 - PAN format validation and business info helpers
 - Receipt formatting and inventory movement helpers
-- Optional REST API (FastAPI) and CLI wrappers
+- Optional REST API (FastAPI)
 
 ## Installation
 
@@ -47,6 +47,26 @@ pip install -e ".[dev]"
 ```
 
 ## Quick Start
+
+### Command line
+
+After installation, use the offline CLI from your terminal:
+
+```text
+$ nepalipos format 125000.5
+Rs. 1,25,000.50
+$ nepalipos words 125000.5
+One Lakh Twenty-Five Thousand Rupees and Fifty Paisa Only
+$ nepalipos vat 1000
+VAT 130.00, total 1130.00
+$ nepalipos phone "+977 984-1234567"
+valid, +9779841234567
+```
+
+`vat` calculates tax on a tax-exclusive amount, using the library's default
+rate unless you pass `--rate`. `phone` only checks and normalizes the format;
+it does not look up the number. Use `nepalipos --help` or any subcommand's
+`--help` for options.
 
 ### Desktop App (GUI)
 
